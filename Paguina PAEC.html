@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un México con inclusión social</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Montserrat:wght@300;500;700&family=Nunito:ital,wght@0,300;0,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+    :root{
+        --azul-1: #07057aff;
+        --azul-2: #1674aa;
+        --azul-3: #176ea0;
+        --azul-4: #08a6ce;
+        --texto-claro: #092c77;
+    }
+
+    {box-sizing: border-box}
+    body {
+        font-family: 'Montserrat', system-ui;
+        background: linear-gradient(180deg, var(--azul-1), var(--azul-2) 40%, var(--azul-3) 70%, var(--azul-4));
+        margin: 0;
+        padding: 0;
+    }
+    header{
+        text-align:center;
+        background:#347eda;
+        color:rgb(255, 255, 255);
+        padding:25px 15px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1{
+        font-family:'Fredoka One';
+        font-size:clamp(2.2rem, 4.4vw, 3.8rem);
+        margin:0;
+        background: linear-gradient(90deg, #ffffff, #e6f9ff, #bfefff);
+        -webkit-background-clip:text;
+        color:transparent;
+    }
+    nav{
+        display:flex;
+        justify-content:center;
+        gap:14px;
+        padding:10px 12px;
+        flex-wrap:wrap;
+        position:sticky;
+        top:0;
+        z-index:999;
+        background: rgba(0, 0, 0, 0.05);
+    }
+    nav a{
+        text-decoration:none;
+        font-weight:700;
+        padding:8px 12px;
+        border-radius:12px;
+        color:#126691;
+    }
+    section{
+        padding:28px;
+        margin:20px auto;
+        max-width:1100px;
+        border-radius:16px;
+        background:white;
+    }
+    h2{
+        font-family:'Fredoka One';
+        font-size:1.7rem;
+        margin:0 0 12px 0;
+        color:#0A4A91;
+    }
+
+    /* IMÁGENES */
+    .imagenes-info img,
+    .imagenes img,
+    .paginas-apoyo img{
+        width:100%;
+        max-width:320px;
+        height:200px;
+        object-fit:cover;
+        border-radius:12px;
+        border:3px solid rgba(0,0,0,0.1);
+    }
+    .imagenes{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:18px
+    }
+
+    /* FORMULARIO NUEVO */
+    .formulario{
+        background:#e6f7ff;
+        padding:25px;
+        border-radius:16px;
+        margin-top:18px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .formulario h3{
+        font-family:'Fredoka One';
+        font-size:1.6rem;
+        color:#0A4A91;
+        margin-bottom:12px;
+    }
+
+    .formulario input,
+    .formulario select,
+    .formulario textarea{
+        width:100%;
+        padding:12px;
+        font-size:1rem;
+        border-radius:10px;
+        border:2px solid #bcd9ea;
+        margin-bottom:12px;
+        background:#ffffff;
+    }
+
+    .formulario button{
+        background:#1595c2;
+        color:white;
+        padding:12px 20px;
+        border:none;
+        border-radius:12px;
+        font-size:1.1rem;
+        cursor:pointer;
+        width:100%;
+        font-weight:700;
+    }
+
+    .video-grid{
+        display:flex;
+        flex-wrap:wrap;
+        gap:12px
+    }
+    .video-grid a{
+        padding:10px 14px;
+        border-radius:10px;
+        font-weight:700;
+        background:#e7faff;
+        text-decoration:none;
+    }
+
+    .paginas-apoyo{
+        display:flex;
+        flex-wrap:wrap;
+        gap:14px;
+        justify-content:center
+    }
+
+    footer{
+        padding:18px;
+        text-align:center;
+        background:rgba(0,0,0,0.05)
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Aprender juntos: Un México con inclusión social</h1>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#inclusion">Inclusión Social</a>
+    <a href="#imagenes">Imágenes</a>
+    <a href="#videos">Videos</a>
+    <a href="#autismos">Tipos de Autismos</a>
+    <a href="#formulario">Formulario</a>
+    <a href="#paginas-apoyo">Páginas de Apoyo</a>
+</nav>
+
+<section id="inicio">
+    <h2>Inicio</h2>
+    <p>
+        La inclusión social es un proceso que garantiza que todas las personas puedan participar plenamente en la vida económica, social, política y cultural.
+    </p>
+    <div class="imagenes-info">
+        <img src="https://edutk.imss.gob.mx/pix/statics/cat-inclusion.jpg" alt="inclusion-1">
+    </div>
+</section>
+
+<section id="inclusion">
+    <h2>¿Qué es la Inclusión Social?</h2>
+    <p>
+        La inclusión social garantiza que todas las personas tengan acceso a servicios, derechos y oportunidades sin discriminación.
+    </p>
+</section>
+
+<section id="imagenes" class="imagenes">
+    <h2>Galería de Imágenes</h2>
+    <img src="https://identidadydesarrollo.com/wp-content/uploads/2023/07/clay-banks-LjqARJaJotc-unsplash-1024x768.jpg" alt="gal-2">
+    <img src="https://www.emiser.es/wp-content/uploads/2021/08/Nuevo_proyecto_44.jpg" alt="gal-3">
+    <img src="https://static.wixstatic.com/media/2164ec_9f63461cc02142c9b7175849db53a9c6~mv2.jpg/v1/fill/w_385,h_256,al_c,lg_1,q_80/2164ec_9f63461cc02142c9b7175849db53a9c6~mv2.jpg" alt="gal-4">
+</section>
+
+<section id="videos" class="videos">
+    <h2>Videos que hablen del tema de la inclusión social</h2>
+
+    <h3>Videos de YouTube</h3>
+    <div class="video-grid">
+        <a href="https://youtu.be/seOpvrzBsms?si=8qGuYPXB2KHYQsPq">Video 1</a>
+        <a href="https://youtu.be/s3Fn1Sfvsmo?si=IiFeSmwY10ylyPqM">Video 2</a>
+    </div>
+
+    <h3>Videos de Instagram</h3>
+    <div class="video-grid">
+        <a href="https://www.instagram.com/reel/DGvns9mxbxL/">Video 1</a>
+        <a href="https://www.instagram.com/reel/DRQo_U3jEtW/">Video 2</a>
+    </div>
+</section>
+
+<section id="autismos">
+    <h2>Tipos de Autismos</h2>
+    <p>
+        El autismo, ahora llamado Trastorno del Espectro Autista (TEA), es una condición del neurodesarrollo que afecta la comunicación, interacción social y el comportamiento.  
+        Existen diversos tipos o niveles dentro del espectro.
+    </p>
+
+    <h3>Principales tipos o niveles del TEA</h3>
+    <ul>
+        <li><strong>Nivel 1 (Funcional o leve):</strong> Requiere apoyo, dificultades sociales.</li>
+        <li><strong>Nivel 2 (Moderado):</strong> Requiere apoyo notable.</li>
+        <li><strong>Nivel 3 (Severo):</strong> Requiere apoyo muy sustancial.</li>
+        <li><strong>Autismo clásico:</strong> Afecta lenguaje, conducta y socialización.</li>
+        <li><strong>Síndrome de Asperger:</strong> Intelecto normal o alto, dificultades sociales.</li>
+        <li><strong>Autismo no especificado:</strong> Presenta rasgos del espectro sin cumplir criterios completos.</li>
+    </ul>
+
+    <h3>Videos sobre Autismo</h3>
+    <div class="video-grid">
+        <a href="https://youtu.be/hBR43vXWIpE?si=sgQRkQ6AbB7RK27h">Video 1</a>
+        <a href="https://youtu.be/JwyjHyGOgmg?si=rOxYTQnnRKhS28Ua">Video 2</a>
+        <a href="https://youtu.be/maHYUmtnals?si=quNT0dJxga7GYlxl">Video 3</a>
+        <a href="https://youtu.be/yc1bCB689bE?si=PSZ94jn8-7n4mYfG">Video 4</a>
+        <a href="https://youtu.be/L1b7xyupCcg?si=24EL5lypVYm94A7O">Video 5</a>
+        <a href="https://youtu.be/4CM-wa7abtI?si=IDQXBOCm6RJXSotX">Video 6</a>
+        <a href="https://youtu.be/tg2HC4HXB_4?si=ocEPtuUYd3m99dia">Video 7</a>
+    </div>
+</section>
+
+
+
+
+
+<!-- FORMULARIO NUEVO DE 10 CAMPOS -->
+<section id="formulario">
+    <h2>Formulario de Registro</h2>
+
+    <div class="formulario">
+        <h3>Completa la información</h3>
+
+        <input type="text" placeholder="Nombre completo">
+        <input type="email" placeholder="Correo electrónico">
+        <input type="number" placeholder="Edad">
+        <input type="text" placeholder="Ciudad y Estado">
+        <select>
+            <option selected disabled>Selecciona tu nivel académico</option>
+            <option>Primaria</option>
+            <option>Secundaria</option>
+            <option>Preparatoria</option>
+            <option>Universidad</option>
+        </select>
+        <select>
+            <option selected disabled>¿Conoces sobre inclusión social?</option>
+            <option>Sí</option>
+            <option>No</option>
+            <option>Poco</option>
+        </select>
+        <input type="text" placeholder="¿Has convivido con personas con TEA?">
+        <textarea placeholder="¿Qué opinas sobre la inclusión?"></textarea>
+        <textarea placeholder="¿Qué mejorarías en tu escuela o comunidad?"></textarea>
+        <input type="text" placeholder="Tu red social (opcional)">
+        
+        <button>Enviar formulario</button>
+    </div>
+</section>
+
+
+<section id="paginas-apoyo" class="paginas-apoyo">
+    <p>Haz clic en una imagen para visitar la página.</p>
+    <a href="https://www.un.org/es/">
+        <img src="https://hijosfelices.org/wp-content/uploads/2024/10/1-48.jpg" alt="ONU">
+    </a>
+    <a href="https://www.conapred.org.mx/educacion/micrositios/educacion-inclusiva/">
+        <img src="https://blogs.gestion.pe/mujer-ejecutiva-y-trasgresora/wp-content/uploads/sites/163/2018/12/1-1.jpg" alt="CONAPRED">
+    </a>
+</section>
+
+<footer>
+    <p>© 2025 Construyendo Inclusión Social | Garcia Rdz Renata Celeste y Villalon Aguilar Danna Astrid | Proyecto actualizado</p>
+</footer>
+
+</body>
+</html>
